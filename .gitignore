@@ -1,0 +1,9 @@
+churn_env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+*.log
+.env
+.vscode/
